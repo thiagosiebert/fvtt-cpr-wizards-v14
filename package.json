@@ -1,0 +1,15 @@
+{
+  "name": "cyberpunk-red-wizards",
+  "version": "1.3.1",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.1.2",
+  "description": "Dev tooling for the cyberpunk-red-wizards Foundry module (tests only; not published).",
+  "scripts": {
+    "test": "node --test --import ./test/setup.mjs \"test/**/*.test.mjs\"",
+    "gen:editor-options": "node tools/gen-editor-options.mjs"
+  },
+  "devDependencies": {
+    "classic-level": "^1.4.1"
+  }
+}

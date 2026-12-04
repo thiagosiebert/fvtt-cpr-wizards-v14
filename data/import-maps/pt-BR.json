@@ -1,0 +1,1512 @@
+{
+  "skills": {
+    "Acting": "Acting",
+    "Bribery": "Bribery",
+    "Athletics": "Athletics",
+    "Brawling": "Brawling",
+    "Concentration": "Concentration",
+    "Conversation": "Conversation",
+    "Drive Land Vehicle": "Drive Land Vehicle",
+    "Education": "Education",
+    "Endurance": "Endurance",
+    "Evasion": "Evasion",
+    "First Aid": "First Aid",
+    "Handgun": "Handgun",
+    "Human Perception": "Human Perception",
+    "Interrogation": "Interrogation",
+    "Language": "Language",
+    "Language (Native)": "Language (English)",
+    "Local Expert": "Local Expert",
+    "Melee Weapon": "Melee Weapon",
+    "Melee Weapons": "Melee Weapon",
+    "Martial Arts": "Martial Arts",
+    "Perception": "Perception",
+    "Personal Grooming": "Personal Grooming",
+    "Persuasion": "Persuasion",
+    "Resist Torture/Drug": "Resist Torture/Drugs",
+    "Resist Torture/Drugs": "Resist Torture/Drugs",
+    "Shoulder Arms": "Shoulder Arms",
+    "Stealth": "Stealth",
+    "Autofire": "Autofire",
+    "Archery": "Archery",
+    "Conceal/Reveal Object": "Conceal/Reveal Object",
+    "Survival": "Survival",
+    "Tracking": "Tracking",
+    "Land Vehicle Tech": "Land Vehicle Tech",
+    "Air Vehicle Tech": "Air Vehicle Tech",
+    "Sea Vehicle Tech": "Sea Vehicle Tech",
+    "Pilot Air Vehicle": "Pilot Air Vehicle",
+    "Pilot Sea Vehicle": "Pilot Sea Vehicle",
+    "Wilderness Survival": "Wilderness Survival",
+    "Basic Tech": "Basic Tech",
+    "Cryptography": "Cryptography",
+    "Deduction": "Deduction",
+    "Electronics/Security Tech": "Electronics/Security Tech",
+    "Forgery": "Forgery",
+    "Library Search": "Library Search",
+    "Pick Lock": "Pick Lock",
+    "Paramedic": "Paramedic",
+    "Weaponstech": "Weaponstech",
+    "Tactics": "Tactics",
+    "Animal Handling": "Animal Handling",
+    "Criminology": "Criminology",
+    "Streetwise": "Streetwise",
+    "Demolition": "Demolitions",
+    "Demolitions": "Demolitions",
+    "Heavy Weapons": "Heavy Weapons",
+    "Science": "Science",
+    "Play Instrument": "Play Instrument",
+    "Accounting": "Accounting",
+    "Bureaucracy": "Bureaucracy",
+    "Business": "Business",
+    "Composition": "Composition",
+    "Contortionist": "Contortionist",
+    "Cybertech": "Cybertech",
+    "Dance": "Dance",
+    "Gamble": "Gamble",
+    "Lip Reading": "Lip Reading",
+    "Paint/Draw/Sculpt": "Paint/Draw/Sculpt",
+    "Photography/Film": "Photography/Film",
+    "Pick Pocket": "Pick Pocket",
+    "Riding": "Riding",
+    "Trading": "Trading",
+    "Wardrobe & Style": "Wardrobe & Style",
+    "Wardrobe and Style": "Wardrobe & Style",
+    "Atuação": "Acting",
+    "Suborno": "Bribery",
+    "Atletismo": "Athletics",
+    "Briga": "Brawling",
+    "Concentração": "Concentration",
+    "Conversação": "Conversation",
+    "Condutor de Veículo Terrestre": "Drive Land Vehicle",
+    "Educação": "Education",
+    "Resistência": "Endurance",
+    "Evasão": "Evasion",
+    "Primeiros Socorros": "First Aid",
+    "Armas de Mão": "Handgun",
+    "Percepção Humana": "Human Perception",
+    "Interrogação": "Interrogation",
+    "Idiomas": "Language",
+    "Conhecimento de Área": "Local Expert",
+    "Armas Brancas": "Melee Weapon",
+    "Arte Marcial": "Martial Arts",
+    "Percepção": "Perception",
+    "Cuidados Pessoais": "Personal Grooming",
+    "Persuasão": "Persuasion",
+    "Resistir à Tortura/Drogas": "Resist Torture/Drugs",
+    "Armas de Ombro": "Shoulder Arms",
+    "Furtividade": "Stealth",
+    "Fogo Automático": "Autofire",
+    "Arquearia": "Archery",
+    "Ocultar/Revelar Objeto": "Conceal/Reveal Object",
+    "Rastreamento": "Tracking",
+    "Tecnologia de Veículos Terrestres": "Land Vehicle Tech",
+    "Tecnologia de Veículos Aéreos": "Air Vehicle Tech",
+    "Tecnologia de Veículos Marítimos": "Sea Vehicle Tech",
+    "Piloto de Veículo Aéreo": "Pilot Air Vehicle",
+    "Piloto de Veículo Marítimo": "Pilot Sea Vehicle",
+    "Sobrevivência na Natureza": "Wilderness Survival",
+    "Tecnologia Básica": "Basic Tech",
+    "Criptografia": "Cryptography",
+    "Dedução": "Deduction",
+    "Tecnologia Eletrônica/de Segurança": "Electronics/Security Tech",
+    "Falsificação": "Forgery",
+    "Biblioteconomia": "Library Search",
+    "Abrir Fechadura": "Pick Lock",
+    "Paramédico": "Paramedic",
+    "Tecnologia de Armas": "Weaponstech",
+    "Táticas": "Tactics",
+    "Trato com Animais": "Animal Handling",
+    "Criminologia": "Criminology",
+    "Manha": "Streetwise",
+    "Demolição": "Demolitions",
+    "Armas Pesadas": "Heavy Weapons",
+    "Ciência": "Science",
+    "Tocar Instrumento": "Play Instrument",
+    "Contabilidade": "Accounting",
+    "Burocracia": "Bureaucracy",
+    "Negócios": "Business",
+    "Criação": "Composition",
+    "Contorcionismo": "Contortionist",
+    "Cibertecnologia": "Cybertech",
+    "Dança": "Dance",
+    "Jogos de Azar": "Gamble",
+    "Leitura Labial": "Lip Reading",
+    "Pintar/Desenhar/Esculpir": "Paint/Draw/Sculpt",
+    "Fotografia/Filmagem": "Photography/Film",
+    "Punga": "Pick Pocket",
+    "Montaria": "Riding",
+    "Comércio": "Trading",
+    "Vestimenta & Estilo": "Wardrobe & Style",
+    "Idiomas (Nativo)": "Language (English)",
+    "Idioma (Nativo)": "Language (English)",
+    "Idiomas (Português)": "Language (English)",
+    "Idioma": "Language",
+    "Artes Marciais": "Martial Arts",
+    "Pistolas": "Handgun",
+    "Esquiva": "Evasion",
+    "Sobrevivência": "Wilderness Survival",
+    "Vestimenta e Estilo": "Wardrobe & Style"
+  },
+  "weapons": {
+    "Very Heavy Pistol": "Very Heavy Pistol",
+    "VH Pistol": "Very Heavy Pistol",
+    "Heavy Pistol": "Heavy Pistol",
+    "Medium Pistol": "Medium Pistol",
+    "Light Melee": "Light Melee",
+    "Light Melee Weapon": "Light Melee",
+    "Medium Melee": "Medium Melee",
+    "Medium Melee Weapon": "Medium Melee",
+    "Heavy Melee": "Heavy Melee",
+    "Heavy Melee Weapon": "Heavy Melee",
+    "Very Heavy Melee": "Very Heavy Melee",
+    "Very Heavy Melee Weapon": "Very Heavy Melee",
+    "Brawling": "Unarmed",
+    "Unarmed": "Unarmed",
+    "Martial Arts": "Martial Arts",
+    "Martial Arts Strike": "Martial Arts",
+    "Shotgun": "Shotgun",
+    "Assault Rifle": "Assault Rifle",
+    "Rippers": "Rippers",
+    "Wolvers": "Wolvers",
+    "Big Knucks": "Big Knucks",
+    "Scratchers": "Scratchers",
+    "Slice 'N Dice": "Slice 'N Dice",
+    "Vampyres": "Vampyres",
+    "Crossbow": "Crossbow",
+    "Flamethrower": "Flamethrower",
+    "Heavy SMG": "Heavy SMG",
+    "Rocket Launcher": "Rocket Launcher",
+    "Sniper Rifle": "Sniper Rifle",
+    "SMG": "SMG",
+    "Air Pistol": "Air Pistol",
+    "Bow": "Bow",
+    "Baseball Bat": "Baseball Bat",
+    "Chainsaw": "Chainsaw",
+    "Combat Knife": "Combat Knife",
+    "Crowbar": "Crowbar",
+    "Dartgun": "Dartgun",
+    "Grenade Launcher": "Grenade Launcher",
+    "Lead Pipe": "Lead Pipe",
+    "Machete": "Machete",
+    "Microwaver": "Microwaver",
+    "Naginata": "Naginata",
+    "Shrieker": "Shrieker",
+    "Sledgehammer": "Sledgehammer",
+    "Spiked Bat": "Spiked Bat",
+    "Stun Baton": "Stun Baton",
+    "Stun Gun": "Stun Gun",
+    "Sword": "Sword",
+    "Thrown Weapon": "Thrown Weapon",
+    "Tomahawk": "Tomahawk",
+    "Pistola Muito Pesada": "Very Heavy Pistol",
+    "Pistola Pesada": "Heavy Pistol",
+    "Pistola Média": "Medium Pistol",
+    "Arma Branca Leve": "Light Melee",
+    "Arma Branca Média": "Medium Melee",
+    "Arma Branca Pesada": "Heavy Melee",
+    "Arma Branca Muito Pesada": "Very Heavy Melee",
+    "Desarmado": "Unarmed",
+    "Artes Marciais": "Martial Arts",
+    "Espingarda": "Shotgun",
+    "Fuzil de Assalto": "Assault Rifle",
+    "Estripadoras": "Rippers",
+    "Lupinos": "Wolvers",
+    "Soco-Inglês Grande": "Big Knucks",
+    "Arranhadoras": "Scratchers",
+    "Fatiador": "Slice 'N Dice",
+    "Vampyros": "Vampyres",
+    "Besta": "Crossbow",
+    "Lança-Chamas": "Flamethrower",
+    "Submetralhadora Pesada": "Heavy SMG",
+    "Lança-Foguetes": "Rocket Launcher",
+    "Fuzil de Precisão": "Sniper Rifle",
+    "Submetralhadora": "SMG",
+    "Pistola de Ar": "Air Pistol",
+    "Arco": "Bow",
+    "Bastão de Beisebol": "Baseball Bat",
+    "Motosserra": "Chainsaw",
+    "Faca de Combate": "Combat Knife",
+    "Pé de Cabra": "Crowbar",
+    "Arma de Dardos": "Dartgun",
+    "Lança-Granadas": "Grenade Launcher",
+    "Cano de Chumbo": "Lead Pipe",
+    "Facão": "Machete",
+    "Micro-ondas": "Microwaver",
+    "Gritador": "Shrieker",
+    "Marreta": "Sledgehammer",
+    "Taco com Cravos": "Spiked Bat",
+    "Bastão de Atordoamento": "Stun Baton",
+    "Arma de Choque": "Stun Gun",
+    "Espada": "Sword",
+    "Arma de Arremesso": "Thrown Weapon",
+    "Machadinha": "Tomahawk"
+  },
+  "cyberwareWeapons": [
+    "Rippers",
+    "Wolvers",
+    "Big Knucks",
+    "Scratchers",
+    "Slice 'N Dice",
+    "Vampyres",
+    "Popup Grenade Launcher",
+    "Cybersnake"
+  ],
+  "weaponUpgrades": {
+    "Underbarrel Shotgun": {
+      "packName": "core_upgrades",
+      "itemName": "Shotgun Underbarrel"
+    },
+    "Shotgun Underbarrel": {
+      "packName": "core_upgrades",
+      "itemName": "Shotgun Underbarrel"
+    },
+    "Underbarrel Grenade Launcher": {
+      "packName": "core_upgrades",
+      "itemName": "Grenade Launcher Underbarrel"
+    },
+    "Drum Magazine": {
+      "packName": "core_upgrades",
+      "itemName": "Drum Magazine (Assault Rifle)"
+    },
+    "Sniping Scope": {
+      "packName": "core_upgrades",
+      "itemName": "Sniping Scope"
+    },
+    "Espingarda Acoplada": {
+      "packName": "core_upgrades",
+      "itemName": "Shotgun Underbarrel"
+    },
+    "Lança-Granadas Acoplado": {
+      "packName": "core_upgrades",
+      "itemName": "Grenade Launcher Underbarrel"
+    },
+    "Pente Tambor (Fuzil de Assalto)": {
+      "packName": "core_upgrades",
+      "itemName": "Drum Magazine (Assault Rifle)"
+    },
+    "Escopo de Precisão": {
+      "packName": "core_upgrades",
+      "itemName": "Sniping Scope"
+    }
+  },
+  "armor": {
+    "Kevlar": {
+      "head": "Kevlar® (Head)",
+      "body": "Kevlar® (Body)",
+      "sp": 7
+    },
+    "Leather": {
+      "head": "Leathers (Head)",
+      "body": "Leathers (Body)",
+      "sp": 4
+    },
+    "Leathers": {
+      "head": "Leathers (Head)",
+      "body": "Leathers (Body)",
+      "sp": 4
+    },
+    "Light Armorjack": {
+      "head": "Light Armorjack (Head)",
+      "body": "Light Armorjack (Body)",
+      "sp": 11
+    },
+    "Medium Armorjack": {
+      "head": "Medium Armorjack (Head)",
+      "body": "Medium Armorjack (Body)",
+      "sp": 13
+    },
+    "Heavy Armorjack": {
+      "head": "Heavy Armorjack (Head)",
+      "body": "Heavy Armorjack (Body)",
+      "sp": 15
+    },
+    "Flak": {
+      "head": "Flak (Head)",
+      "body": "Flak (Body)",
+      "sp": 15
+    },
+    "Metalgear": {
+      "head": "Metalgear® (Head)",
+      "body": "Metalgear® (Body)",
+      "sp": 18
+    },
+    "Bodyweight Suit": {
+      "head": "Bodyweight (Head)",
+      "body": "Bodyweight Suit",
+      "sp": 11
+    },
+    "L Armorjack": {
+      "head": "Light Armorjack (Head)",
+      "body": "Light Armorjack (Body)",
+      "sp": 11
+    },
+    "M Armorjack": {
+      "head": "Medium Armorjack (Head)",
+      "body": "Medium Armorjack (Body)",
+      "sp": 13
+    },
+    "Subdermal": {
+      "sp": 11,
+      "cyberware": "Subdermal Armor"
+    },
+    "Kevlar®": {
+      "head": "Kevlar® (Head)",
+      "body": "Kevlar® (Body)",
+      "sp": 7
+    },
+    "Couro": {
+      "head": "Leathers (Head)",
+      "body": "Leathers (Body)",
+      "sp": 4
+    },
+    "Couros": {
+      "head": "Leathers (Head)",
+      "body": "Leathers (Body)",
+      "sp": 4
+    },
+    "Jaqueta Blindada Leve": {
+      "head": "Light Armorjack (Head)",
+      "body": "Light Armorjack (Body)",
+      "sp": 11
+    },
+    "Jaqueta Blindada Média": {
+      "head": "Medium Armorjack (Head)",
+      "body": "Medium Armorjack (Body)",
+      "sp": 13
+    },
+    "Jaqueta Blindada Pesada": {
+      "head": "Heavy Armorjack (Head)",
+      "body": "Heavy Armorjack (Body)",
+      "sp": 15
+    },
+    "Traje Corporal": {
+      "head": "Bodyweight (Head)",
+      "body": "Bodyweight Suit",
+      "sp": 11
+    },
+    "Blindagem Subdérmica": {
+      "sp": 11,
+      "cyberware": "Subdermal Armor"
+    }
+  },
+  "equipment": {
+    "Radio Communicator": {
+      "packName": "core_gear",
+      "itemName": "Radio Communicator"
+    },
+    "Disposable Cellphone": {
+      "packName": "core_gear",
+      "itemName": "Disposable Cell Phone"
+    },
+    "Disposable Cell Phone": {
+      "packName": "core_gear",
+      "itemName": "Disposable Cell Phone"
+    },
+    "Flashlight": {
+      "packName": "core_gear",
+      "itemName": "Flashlight"
+    },
+    "Virtuality Goggles": {
+      "packName": "core_gear",
+      "itemName": "Virtuality Goggles"
+    },
+    "Rope": {
+      "packName": "core_gear",
+      "itemName": "Rope (60m/yd)"
+    },
+    "Agent": {
+      "packName": "core_gear",
+      "itemName": "Agent"
+    },
+    "Grapple Gun": {
+      "packName": "core_gear",
+      "itemName": "Grapple Gun"
+    },
+    "Tent & Camping Equipment": {
+      "packName": "core_gear",
+      "itemName": "Tent and Camping Equipment"
+    },
+    "Binoculars": {
+      "packName": "core_gear",
+      "itemName": "Binoculars"
+    },
+    "Handcuffs": {
+      "packName": "core_gear",
+      "itemName": "Handcuffs"
+    },
+    "Radio Scanner/Music Player": {
+      "packName": "core_gear",
+      "itemName": "Radio Scanner/Music Player"
+    },
+    "Bulletproof Shield": {
+      "packName": "core_armor",
+      "itemName": "Bullet Proof Shield"
+    },
+    "Homing Tracers": {
+      "packName": "core_gear",
+      "itemName": "Homing Tracer"
+    },
+    "Homing Tracer": {
+      "packName": "core_gear",
+      "itemName": "Homing Tracer"
+    },
+    "Cyberaudio Suite": {
+      "packName": "core_cyberware",
+      "itemName": "Cyberaudio Suite"
+    },
+    "Amplified Hearing": {
+      "packName": "core_cyberware",
+      "itemName": "Amplified Hearing"
+    },
+    "Level Dampners": {
+      "packName": "core_cyberware",
+      "itemName": "Level Damper"
+    },
+    "Level Dampers": {
+      "packName": "core_cyberware",
+      "itemName": "Level Damper"
+    },
+    "Level Damper": {
+      "packName": "core_cyberware",
+      "itemName": "Level Damper"
+    },
+    "Anti-Dazzle": {
+      "packName": "core_cyberware",
+      "itemName": "Anti-Dazzle"
+    },
+    "Cybereye": {
+      "packName": "core_cyberware",
+      "itemName": "Cybereye"
+    },
+    "Cybereyes": {
+      "packName": "core_cyberware",
+      "itemName": "Cybereye"
+    },
+    "Sandevistan": {
+      "packName": "core_cyberware",
+      "itemName": "Sandevistan"
+    },
+    "Low Light/IR/UV": {
+      "packName": "core_cyberware",
+      "itemName": "Low Light/IR/UV"
+    },
+    "Lowlight/Infrared/UV": {
+      "packName": "core_cyberware",
+      "itemName": "Low Light/IR/UV"
+    },
+    "Lowlight/Infrared Vision/UV": {
+      "packName": "core_cyberware",
+      "itemName": "Low Light/IR/UV"
+    },
+    "Artificial Shoulder Mount": {
+      "packName": "core_cyberware",
+      "itemName": "Artificial Shoulder Mount"
+    },
+    "Targeting Scope": {
+      "packName": "core_cyberware",
+      "itemName": "Targeting Scope"
+    },
+    "TeleOptics": {
+      "packName": "core_cyberware",
+      "itemName": "TeleOptics"
+    },
+    "Techhair": {
+      "packName": "core_cyberware",
+      "itemName": "Techhair"
+    },
+    "Neural Link": {
+      "packName": "core_cyberware",
+      "itemName": "Neural Link"
+    },
+    "Interface Plugs": {
+      "packName": "core_cyberware",
+      "itemName": "Interface Plugs"
+    },
+    "Nasal Filters": {
+      "packName": "core_cyberware",
+      "itemName": "Nasal Filters"
+    },
+    "Chipware Socket": {
+      "packName": "core_cyberware",
+      "itemName": "Chipware Socket"
+    },
+    "Tactile Boost": {
+      "packName": "core_cyberware",
+      "itemName": "Tactile Boost"
+    },
+    "Kerenzikov Speedware": {
+      "packName": "core_cyberware",
+      "itemName": "Kerenzikov"
+    },
+    "Pain Editor": {
+      "packName": "core_cyberware",
+      "itemName": "Pain Editor"
+    },
+    "Cyberarm": {
+      "packName": "core_cyberware",
+      "itemName": "Cyberarm"
+    },
+    "Cyberleg": {
+      "packName": "core_cyberware",
+      "itemName": "Cyberleg"
+    },
+    "Jump Booster": {
+      "packName": "core_cyberware",
+      "itemName": "Jump Booster"
+    },
+    "Jump Boosters": {
+      "packName": "core_cyberware",
+      "itemName": "Jump Booster"
+    },
+    "Cybersnake": {
+      "packName": "core_cyberware",
+      "itemName": "Cybersnake"
+    },
+    "Popup Grenade Launcher": {
+      "packName": "core_cyberware",
+      "itemName": "Popup Grenade Launcher"
+    },
+    "Popup Ranged Weapon": {
+      "packName": "core_cyberware",
+      "itemName": "Popup Ranged Weapon"
+    },
+    "Grafted Muscle & Bone Lace": {
+      "packName": "core_cyberware",
+      "itemName": "Grafted Muscle and Bone Lace"
+    },
+    "Grafted Muscle and Bone Lace": {
+      "packName": "core_cyberware",
+      "itemName": "Grafted Muscle and Bone Lace"
+    },
+    "MicroVideo": {
+      "packName": "core_cyberware",
+      "itemName": "MicroVideo"
+    },
+    "Black Lace": {
+      "packName": "core_drugs",
+      "itemName": "Black Lace"
+    },
+    "Synthcoke": {
+      "packName": "core_drugs",
+      "itemName": "Synthcoke"
+    },
+    "Implanted Linear Frame β (Beta)": {
+      "packName": "core_cyberware",
+      "itemName": "Implanted Linear Frame β (Beta)"
+    },
+    "Implanted Linear Frame Σ (Sigma)": {
+      "packName": "core_cyberware",
+      "itemName": "Implanted Linear Frame ∑ (Sigma)"
+    },
+    "Subdermal Armor": {
+      "packName": "core_cyberware",
+      "itemName": "Subdermal Armor"
+    },
+    "Biomonitor": {
+      "packName": "core_cyberware",
+      "itemName": "Biomonitor"
+    },
+    "Hidden Holster": {
+      "packName": "core_cyberware",
+      "itemName": "Hidden Holster"
+    },
+    "Image Enhance": {
+      "packName": "core_cyberware",
+      "itemName": "Image Enhance"
+    },
+    "MicroOptics": {
+      "packName": "core_cyberware",
+      "itemName": "MicroOptics"
+    },
+    "Toxin Binders": {
+      "packName": "core_cyberware",
+      "itemName": "Toxin Binders"
+    },
+    "Enhanced Antibodies": {
+      "packName": "core_cyberware",
+      "itemName": "Enhanced Antibodies"
+    },
+    "Independent Air Supply": {
+      "packName": "core_cyberware",
+      "itemName": "Independent Air Supply"
+    },
+    "Olfactory Boost": {
+      "packName": "core_cyberware",
+      "itemName": "Olfactory Boost"
+    },
+    "Radar/Sonar Implant": {
+      "packName": "core_cyberware",
+      "itemName": "Radar/Sonar Implant"
+    },
+    "Radiation Detector": {
+      "packName": "core_cyberware",
+      "itemName": "Radiation Detector"
+    },
+    "Sensor Array": {
+      "packName": "core_cyberware",
+      "itemName": "Sensor Array"
+    },
+    "Shift Tacts": {
+      "packName": "core_cyberware",
+      "itemName": "Shift Tacts"
+    },
+    "Shoulder Cam": {
+      "packName": "core_cyberware",
+      "itemName": "Shoulder Cam"
+    },
+    "Skinwatch": {
+      "packName": "core_cyberware",
+      "itemName": "Skinwatch"
+    },
+    "Subdermal Grip": {
+      "packName": "core_cyberware",
+      "itemName": "Subdermal Grip"
+    },
+    "Subdermal Pocket": {
+      "packName": "core_cyberware",
+      "itemName": "Subdermal Pocket"
+    },
+    "Voice Stress Analyzer": {
+      "packName": "core_cyberware",
+      "itemName": "Voice Stress Analyzer"
+    },
+    "MultiOptic Mount": {
+      "packName": "core_cyberware",
+      "itemName": "MultiOptic Mount"
+    },
+    "Grapple Hand": {
+      "packName": "core_cyberware",
+      "itemName": "Grapple Hand"
+    },
+    "Tool Hand": {
+      "packName": "core_cyberware",
+      "itemName": "Tool Hand"
+    },
+    "Cyberdeck (Hardwired)": {
+      "packName": "core_cyberware",
+      "itemName": "Cyberdeck (Hardwired)"
+    },
+    "Popup Melee Weapon": {
+      "packName": "core_cyberware",
+      "itemName": "Popup Melee Weapon"
+    },
+    "Popup Shield": {
+      "packName": "core_cyberware",
+      "itemName": "Popup Shield"
+    },
+    "Quick Change Mount": {
+      "packName": "core_cyberware",
+      "itemName": "Quick Change Mount"
+    },
+    "EMP Threading": {
+      "packName": "core_cyberware",
+      "itemName": "EMP Threading"
+    },
+    "Internal Agent": {
+      "packName": "core_cyberware",
+      "itemName": "Internal Agent"
+    },
+    "Skin Weave": {
+      "packName": "core_cyberware",
+      "itemName": "Skin Weave"
+    },
+    "Chemskin": {
+      "packName": "core_cyberware",
+      "itemName": "Chemskin"
+    },
+    "Chyron": {
+      "packName": "core_cyberware",
+      "itemName": "Chyron"
+    },
+    "Light Tattoo": {
+      "packName": "core_cyberware",
+      "itemName": "Light Tattoo"
+    },
+    "Color Shift": {
+      "packName": "core_cyberware",
+      "itemName": "Color Shift"
+    },
+    "AudioVox": {
+      "packName": "core_cyberware",
+      "itemName": "AudioVox"
+    },
+    "Audio Vox": {
+      "packName": "core_cyberware",
+      "itemName": "AudioVox"
+    },
+    "Boost": {
+      "packName": "core_drugs",
+      "itemName": "Boost"
+    },
+    "Smash": {
+      "packName": "core_drugs",
+      "itemName": "Smash"
+    },
+    "Blue Glass": {
+      "packName": "core_drugs",
+      "itemName": "Blue Glass"
+    },
+    "Stim": {
+      "packName": "core_drugs",
+      "itemName": "Stim"
+    },
+    "Speedheal": {
+      "packName": "core_drugs",
+      "itemName": "Speedheal"
+    },
+    "Surge": {
+      "packName": "core_drugs",
+      "itemName": "Surge"
+    },
+    "Antibiotic": {
+      "packName": "core_drugs",
+      "itemName": "Antibiotic"
+    },
+    "Rapidetox": {
+      "packName": "core_drugs",
+      "itemName": "Rapidetox"
+    },
+    "Airhypo": {
+      "packName": "core_gear",
+      "itemName": "Airhypo"
+    },
+    "Anti-Smog Breathing Mask": {
+      "packName": "core_gear",
+      "itemName": "Anti-Smog Breathing Mask"
+    },
+    "Carryall": {
+      "packName": "core_gear",
+      "itemName": "Carryall"
+    },
+    "Computer": {
+      "packName": "core_gear",
+      "itemName": "Computer"
+    },
+    "Cyberdeck": {
+      "packName": "core_gear",
+      "itemName": "Cyberdeck"
+    },
+    "Duct Tape": {
+      "packName": "core_gear",
+      "itemName": "Duct Tape"
+    },
+    "Food Stick": {
+      "packName": "core_gear",
+      "itemName": "Food Stick"
+    },
+    "Glow Stick": {
+      "packName": "core_gear",
+      "itemName": "Glow Stick"
+    },
+    "Lock Picking Set": {
+      "packName": "core_gear",
+      "itemName": "Lock Picking Set"
+    },
+    "Medtech Bag": {
+      "packName": "core_gear",
+      "itemName": "Medtech Bag"
+    },
+    "MRE": {
+      "packName": "core_gear",
+      "itemName": "MRE"
+    },
+    "Personal CarePak": {
+      "packName": "core_gear",
+      "itemName": "Personal CarePak"
+    },
+    "Pocket Amplifier": {
+      "packName": "core_gear",
+      "itemName": "Pocket Amplifier"
+    },
+    "Road Flare": {
+      "packName": "core_gear",
+      "itemName": "Road Flare"
+    },
+    "Smart Glasses": {
+      "packName": "core_gear",
+      "itemName": "Smart Glasses"
+    },
+    "Tech Bag": {
+      "packName": "core_gear",
+      "itemName": "Tech Bag"
+    },
+    "Techtool": {
+      "packName": "core_gear",
+      "itemName": "Techtool"
+    },
+    "Tracer Button": {
+      "packName": "core_gear",
+      "itemName": "Tracer Button"
+    },
+    "Video Camera": {
+      "packName": "core_gear",
+      "itemName": "Video Camera"
+    },
+    "Rádio Comunicador": {
+      "packName": "core_gear",
+      "itemName": "Radio Communicator"
+    },
+    "Celular Descartável": {
+      "packName": "core_gear",
+      "itemName": "Disposable Cell Phone"
+    },
+    "Lanterna": {
+      "packName": "core_gear",
+      "itemName": "Flashlight"
+    },
+    "Óculos de Realidade Virtual": {
+      "packName": "core_gear",
+      "itemName": "Virtuality Goggles"
+    },
+    "Corda (60 m)": {
+      "packName": "core_gear",
+      "itemName": "Rope (60m/yd)"
+    },
+    "Agente": {
+      "packName": "core_gear",
+      "itemName": "Agent"
+    },
+    "Arpéu": {
+      "packName": "core_gear",
+      "itemName": "Grapple Gun"
+    },
+    "Barraca e Equipamento de Acampar": {
+      "packName": "core_gear",
+      "itemName": "Tent and Camping Equipment"
+    },
+    "Binóculos": {
+      "packName": "core_gear",
+      "itemName": "Binoculars"
+    },
+    "Algemas": {
+      "packName": "core_gear",
+      "itemName": "Handcuffs"
+    },
+    "Rádio/Tocador de Música": {
+      "packName": "core_gear",
+      "itemName": "Radio Scanner/Music Player"
+    },
+    "Escudo à Prova de Balas": {
+      "packName": "core_armor",
+      "itemName": "Bullet Proof Shield"
+    },
+    "Rastreador de Retorno": {
+      "packName": "core_gear",
+      "itemName": "Homing Tracer"
+    },
+    "Pacote de Ciberáudio": {
+      "packName": "core_cyberware",
+      "itemName": "Cyberaudio Suite"
+    },
+    "Audição Amplificada": {
+      "packName": "core_cyberware",
+      "itemName": "Amplified Hearing"
+    },
+    "Amortecedor de Nível": {
+      "packName": "core_cyberware",
+      "itemName": "Level Damper"
+    },
+    "Antibrilho": {
+      "packName": "core_cyberware",
+      "itemName": "Anti-Dazzle"
+    },
+    "Ciberolho": {
+      "packName": "core_cyberware",
+      "itemName": "Cybereye"
+    },
+    "Luz Baixa/Infravermelho/IV": {
+      "packName": "core_cyberware",
+      "itemName": "Low Light/IR/UV"
+    },
+    "Armação Artificial de Ombro": {
+      "packName": "core_cyberware",
+      "itemName": "Artificial Shoulder Mount"
+    },
+    "Escopo de Mira": {
+      "packName": "core_cyberware",
+      "itemName": "Targeting Scope"
+    },
+    "Tele-Óptica": {
+      "packName": "core_cyberware",
+      "itemName": "TeleOptics"
+    },
+    "Tecnocabelo": {
+      "packName": "core_cyberware",
+      "itemName": "Techhair"
+    },
+    "Link Neural": {
+      "packName": "core_cyberware",
+      "itemName": "Neural Link"
+    },
+    "Plugues de Interface": {
+      "packName": "core_cyberware",
+      "itemName": "Interface Plugs"
+    },
+    "Filtros Nasais": {
+      "packName": "core_cyberware",
+      "itemName": "Nasal Filters"
+    },
+    "Encaixe de Chip": {
+      "packName": "core_cyberware",
+      "itemName": "Chipware Socket"
+    },
+    "Melhoria Tátil": {
+      "packName": "core_cyberware",
+      "itemName": "Tactile Boost"
+    },
+    "Editor de Dor": {
+      "packName": "core_cyberware",
+      "itemName": "Pain Editor"
+    },
+    "Ciberbraço": {
+      "packName": "core_cyberware",
+      "itemName": "Cyberarm"
+    },
+    "Ciberperna": {
+      "packName": "core_cyberware",
+      "itemName": "Cyberleg"
+    },
+    "Impulsionador de Salto": {
+      "packName": "core_cyberware",
+      "itemName": "Jump Booster"
+    },
+    "Cibercobra": {
+      "packName": "core_cyberware",
+      "itemName": "Cybersnake"
+    },
+    "Lança-Granadas Retrátil": {
+      "packName": "core_cyberware",
+      "itemName": "Popup Grenade Launcher"
+    },
+    "Arma de Longo Alcance Retrátil": {
+      "packName": "core_cyberware",
+      "itemName": "Popup Ranged Weapon"
+    },
+    "Músculo Enxertado e Renda Óssea": {
+      "packName": "core_cyberware",
+      "itemName": "Grafted Muscle and Bone Lace"
+    },
+    "Microvídeo": {
+      "packName": "core_cyberware",
+      "itemName": "MicroVideo"
+    },
+    "Laço Negro": {
+      "packName": "core_drugs",
+      "itemName": "Black Lace"
+    },
+    "Coca Sintética": {
+      "packName": "core_drugs",
+      "itemName": "Synthcoke"
+    },
+    "Implante de Estrutura Linear β (Beta)": {
+      "packName": "core_cyberware",
+      "itemName": "Implanted Linear Frame β (Beta)"
+    },
+    "Implante de Estrutura Linear ∑ (Sigma)": {
+      "packName": "core_cyberware",
+      "itemName": "Implanted Linear Frame ∑ (Sigma)"
+    },
+    "Armadura Subdérmica": {
+      "packName": "core_cyberware",
+      "itemName": "Subdermal Armor"
+    },
+    "Coldre Oculto": {
+      "packName": "core_cyberware",
+      "itemName": "Hidden Holster"
+    },
+    "Melhoria de Imagem": {
+      "packName": "core_cyberware",
+      "itemName": "Image Enhance"
+    },
+    "Micro-Óptica": {
+      "packName": "core_cyberware",
+      "itemName": "MicroOptics"
+    },
+    "Acumuladores de Toxina": {
+      "packName": "core_cyberware",
+      "itemName": "Toxin Binders"
+    },
+    "Anticorpos Melhorados": {
+      "packName": "core_cyberware",
+      "itemName": "Enhanced Antibodies"
+    },
+    "Suprimento de Ar Independente": {
+      "packName": "core_cyberware",
+      "itemName": "Independent Air Supply"
+    },
+    "Melhoria Olfativa": {
+      "packName": "core_cyberware",
+      "itemName": "Olfactory Boost"
+    },
+    "Implante de Radar/Sonar": {
+      "packName": "core_cyberware",
+      "itemName": "Radar/Sonar Implant"
+    },
+    "Detector de Radiação": {
+      "packName": "core_cyberware",
+      "itemName": "Radiation Detector"
+    },
+    "Matriz de Sensores": {
+      "packName": "core_cyberware",
+      "itemName": "Sensor Array"
+    },
+    "Lentes Mutáveis": {
+      "packName": "core_cyberware",
+      "itemName": "Shift Tacts"
+    },
+    "Câmera de Ombro": {
+      "packName": "core_cyberware",
+      "itemName": "Shoulder Cam"
+    },
+    "Relógio de Pele": {
+      "packName": "core_cyberware",
+      "itemName": "Skinwatch"
+    },
+    "Empunhadura Subdérmica": {
+      "packName": "core_cyberware",
+      "itemName": "Subdermal Grip"
+    },
+    "Bolso Subdérmico": {
+      "packName": "core_cyberware",
+      "itemName": "Subdermal Pocket"
+    },
+    "Analisador de Estresse na Voz": {
+      "packName": "core_cyberware",
+      "itemName": "Voice Stress Analyzer"
+    },
+    "Armação Multióptica": {
+      "packName": "core_cyberware",
+      "itemName": "MultiOptic Mount"
+    },
+    "Mão Arpéu": {
+      "packName": "core_cyberware",
+      "itemName": "Grapple Hand"
+    },
+    "Mão Ferramenta": {
+      "packName": "core_cyberware",
+      "itemName": "Tool Hand"
+    },
+    "Ciberdeque (Integrado)": {
+      "packName": "core_cyberware",
+      "itemName": "Cyberdeck (Hardwired)"
+    },
+    "Arma Branca Retrátil": {
+      "packName": "core_cyberware",
+      "itemName": "Popup Melee Weapon"
+    },
+    "Escudo Retrátil": {
+      "packName": "core_cyberware",
+      "itemName": "Popup Shield"
+    },
+    "Troca Rápida": {
+      "packName": "core_cyberware",
+      "itemName": "Quick Change Mount"
+    },
+    "Fios PEM": {
+      "packName": "core_cyberware",
+      "itemName": "EMP Threading"
+    },
+    "Agente Interno": {
+      "packName": "core_cyberware",
+      "itemName": "Internal Agent"
+    },
+    "Capa de Pele": {
+      "packName": "core_cyberware",
+      "itemName": "Skin Weave"
+    },
+    "Pele Química": {
+      "packName": "core_cyberware",
+      "itemName": "Chemskin"
+    },
+    "Quíron": {
+      "packName": "core_cyberware",
+      "itemName": "Chyron"
+    },
+    "Tatuagens Luminosas": {
+      "packName": "core_cyberware",
+      "itemName": "Light Tattoo"
+    },
+    "Mudança de Cor": {
+      "packName": "core_cyberware",
+      "itemName": "Color Shift"
+    },
+    "ÁudioVox": {
+      "packName": "core_cyberware",
+      "itemName": "AudioVox"
+    },
+    "Impulso": {
+      "packName": "core_drugs",
+      "itemName": "Boost"
+    },
+    "Quebra-Tudo": {
+      "packName": "core_drugs",
+      "itemName": "Smash"
+    },
+    "Vidro Azul": {
+      "packName": "core_drugs",
+      "itemName": "Blue Glass"
+    },
+    "Estimulante": {
+      "packName": "core_drugs",
+      "itemName": "Stim"
+    },
+    "Cura Rápida (Speedheal)": {
+      "packName": "core_drugs",
+      "itemName": "Speedheal"
+    },
+    "Surto": {
+      "packName": "core_drugs",
+      "itemName": "Surge"
+    },
+    "Antibiótico": {
+      "packName": "core_drugs",
+      "itemName": "Antibiotic"
+    },
+    "Desintoxicação Rápida": {
+      "packName": "core_drugs",
+      "itemName": "Rapidetox"
+    },
+    "Injetor": {
+      "packName": "core_gear",
+      "itemName": "Airhypo"
+    },
+    "Máscara de Respiração Antipoluição": {
+      "packName": "core_gear",
+      "itemName": "Anti-Smog Breathing Mask"
+    },
+    "Levatudo": {
+      "packName": "core_gear",
+      "itemName": "Carryall"
+    },
+    "Computador": {
+      "packName": "core_gear",
+      "itemName": "Computer"
+    },
+    "Ciberdeque": {
+      "packName": "core_gear",
+      "itemName": "Cyberdeck"
+    },
+    "Fita Adesiva": {
+      "packName": "core_gear",
+      "itemName": "Duct Tape"
+    },
+    "Palito de Comida": {
+      "packName": "core_gear",
+      "itemName": "Food Stick"
+    },
+    "Vareta Luminosa": {
+      "packName": "core_gear",
+      "itemName": "Glow Stick"
+    },
+    "Kit de Arrombamento": {
+      "packName": "core_gear",
+      "itemName": "Lock Picking Set"
+    },
+    "Bolsa de Tecnomédico": {
+      "packName": "core_gear",
+      "itemName": "Medtech Bag"
+    },
+    "RPC": {
+      "packName": "core_gear",
+      "itemName": "MRE"
+    },
+    "Kit de Cuidados Pessoais": {
+      "packName": "core_gear",
+      "itemName": "Personal CarePak"
+    },
+    "Amplificador de Bolso": {
+      "packName": "core_gear",
+      "itemName": "Pocket Amplifier"
+    },
+    "Sinalizador de Estrada": {
+      "packName": "core_gear",
+      "itemName": "Road Flare"
+    },
+    "Óculos Inteligentes": {
+      "packName": "core_gear",
+      "itemName": "Smart Glasses"
+    },
+    "Bolsa de Tecnologia": {
+      "packName": "core_gear",
+      "itemName": "Tech Bag"
+    },
+    "Tecnoferramenta": {
+      "packName": "core_gear",
+      "itemName": "Techtool"
+    },
+    "Botão Rastreador": {
+      "packName": "core_gear",
+      "itemName": "Tracer Button"
+    },
+    "Câmera de Vídeo": {
+      "packName": "core_gear",
+      "itemName": "Video Camera"
+    }
+  },
+  "ammo": {
+    "Slug Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Slug (Basic)"
+    },
+    "Expansive Slug Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Slug (Expansive)"
+    },
+    "Very Heavy Pistol Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Very Heavy Pistol (Basic)"
+    },
+    "VH Pistol Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Very Heavy Pistol (Basic)"
+    },
+    "Heavy Pistol Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Heavy Pistol (Basic)"
+    },
+    "Pistol Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Medium Pistol (Basic)"
+    },
+    "H Pistol Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Heavy Pistol (Basic)"
+    },
+    "Rifle Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Rifle (Basic)"
+    },
+    "Basic Rifle Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Rifle (Basic)"
+    },
+    "Rifle": {
+      "packName": "core_ammo",
+      "itemName": "Rifle (Basic)"
+    },
+    "Armor Piercing Pistol Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Medium Pistol (Armor-Piercing)"
+    },
+    "Armor Piercing Rifle Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Rifle (Armor-Piercing)"
+    },
+    "Armor Piercing Shotgun Slug": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Slug (Armor-Piercing)"
+    },
+    "Armor Piercing Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Rifle (Armor-Piercing)"
+    },
+    "Arrow Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Arrow (Basic)"
+    },
+    "Flamethrower Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Shell (Incendiary)"
+    },
+    "Incendiary Shotgun Shells": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Shell (Incendiary)"
+    },
+    "Incendiary Grenade": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Incendiary)"
+    },
+    "Flashbang Grenade": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Flashbang)"
+    },
+    "Teargas Grenade": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Teargas)"
+    },
+    "Smoke Grenade": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Smoke)"
+    },
+    "Armor Piercing Grenade": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Armor-Piercing)"
+    },
+    "EMP Grenade": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (EMP)"
+    },
+    "Biotoxin Grenade": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Biotoxin)"
+    },
+    "Poison Grenade": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Poison)"
+    },
+    "Sleep Grenade": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Sleep)"
+    },
+    "Shotgun Shells": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Shell (Basic)"
+    },
+    "Shotgun Shell Ammo": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Shell (Basic)"
+    },
+    "Battery Pack": {
+      "packName": "core_ammo",
+      "itemName": "Battery Pack"
+    },
+    "Balote de Espingarda (Básica)": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Slug (Basic)"
+    },
+    "Balote de Espingarda (Expansiva)": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Slug (Expansive)"
+    },
+    "Pistola Muito Pesada (Básica)": {
+      "packName": "core_ammo",
+      "itemName": "Very Heavy Pistol (Basic)"
+    },
+    "Pistola Pesada (Básica)": {
+      "packName": "core_ammo",
+      "itemName": "Heavy Pistol (Basic)"
+    },
+    "Pistola Média (Básica)": {
+      "packName": "core_ammo",
+      "itemName": "Medium Pistol (Basic)"
+    },
+    "Fuzil (Básica)": {
+      "packName": "core_ammo",
+      "itemName": "Rifle (Basic)"
+    },
+    "Pistola Média (Perfuradora de Armadura)": {
+      "packName": "core_ammo",
+      "itemName": "Medium Pistol (Armor-Piercing)"
+    },
+    "Fuzil (Perfuradora de Armadura)": {
+      "packName": "core_ammo",
+      "itemName": "Rifle (Armor-Piercing)"
+    },
+    "Balote de Espingarda (Perfuradora de Armadura)": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Slug (Armor-Piercing)"
+    },
+    "Flecha (Básica)": {
+      "packName": "core_ammo",
+      "itemName": "Arrow (Basic)"
+    },
+    "Cartucho de Espingarda (Incendiária)": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Shell (Incendiary)"
+    },
+    "Granada (Incendiária)": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Incendiary)"
+    },
+    "Granada (Atordoamento (Flashbang))": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Flashbang)"
+    },
+    "Granada (Gás Lacrimogêneo)": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Teargas)"
+    },
+    "Granada (Fumaça)": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Smoke)"
+    },
+    "Granada (Perfuradora de Armadura)": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Armor-Piercing)"
+    },
+    "Granada (PEM)": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (EMP)"
+    },
+    "Granada (Biotoxina)": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Biotoxin)"
+    },
+    "Granada (Venenosa)": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Poison)"
+    },
+    "Granada (Dormir)": {
+      "packName": "core_ammo",
+      "itemName": "Grenade (Sleep)"
+    },
+    "Cartucho de Espingarda (Básica)": {
+      "packName": "core_ammo",
+      "itemName": "Shotgun Shell (Basic)"
+    },
+    "Bateria Recarregável": {
+      "packName": "core_ammo",
+      "itemName": "Battery Pack"
+    }
+  },
+  "qualityPrefixes": {
+    "Poor Quality": "poor",
+    "Excellent Quality": "excellent",
+    "Excellent": "excellent",
+    "Qualidade Baixa": "poor",
+    "Baixa Qualidade": "poor",
+    "Qualidade Excelente": "excellent",
+    "Excelente Qualidade": "excellent",
+    "Excelente": "excellent"
+  },
+  "sectionHeaders": {
+    "stats": "▶ INT ▶ REF ▶ DES ▶ TÉC ▶ AUT",
+    "hp": "▶ Pontos de Vida",
+    "armor": "Blindagem:",
+    "weapons": "Armas",
+    "skills": "▶ Bases de Perícia",
+    "roleAbility": "▶ Habilidade de Papel",
+    "equipment": "▶ Cibernéticos e Equipamentos Especiais"
+  },
+  "roleAbilities": {
+    "Combat Awareness": "Solo",
+    "Moto": "Nomad",
+    "Moto Family": "Nomad",
+    "Interface": "Netrunner",
+    "Maker": "Tech",
+    "Medicine": "Medtech",
+    "Credibility": "Media",
+    "Teamwork": "Exec",
+    "Backup": "Lawman",
+    "Operator": "Fixer",
+    "Charismatic Impact": "Rockerboy",
+    "Percepção de Combate": "Solo",
+    "Família Moto": "Nomad",
+    "Criador": "Tech",
+    "Medicina": "Medtech",
+    "Credibilidade": "Media",
+    "Trabalho em Equipe": "Exec",
+    "Reforços": "Lawman",
+    "Operador": "Fixer",
+    "Impacto Carismático": "Rockerboy"
+  },
+  "popupWeapons": {
+    "Popup Heavy SMG": {
+      "weapon": "Heavy SMG",
+      "mount": "Popup Ranged Weapon"
+    }
+  },
+  "labels": {
+    "junkArmorMarker": "▶ Blindagem",
+    "armorKeyword": "Blindagem:",
+    "armorKeywords": [
+      "Blindagem:",
+      "Armadura:",
+      "Armor:"
+    ],
+    "weaponsKeyword": "Armas",
+    "headSp": "(?:Cabeça|Head)\\s+(\\d+)\\s*(?:PB|SP)",
+    "bodySp": "(?:Corpo|Body)\\s+(\\d+)\\s*(?:PB|SP)"
+  }
+}
